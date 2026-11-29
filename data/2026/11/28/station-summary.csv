@@ -1,0 +1,55 @@
+Station,Date,Max Temperature (°C),Min Temperature (°C),Avg Humidity (%),Max Wind (km/h),Total Precipitation (l)
+Alaró,2026-11-28,18.2,8,72.3,0,0
+Alcúdia,2026-11-28,19.6,5.7,79.1,11.2,0
+Algaida,2026-11-28,18.1,9.3,73.5,14.8,0
+Andratx,2026-11-28,19.7,9.5,74.4,7.6,0
+Ariany,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Artà,2026-11-28,19.5,5.5,83.8,15.8,0
+Banyalbufar,2026-11-28,13.2,9.8,88.5,9.3,0
+Binissalem,2026-11-28,21.9,3.5,83.1,9.3,0.51
+Búger,2026-11-28,19.4,3.8,81.3,12.2,0
+Bunyola,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Cabrera,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Calvià,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Campanet,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Campos,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Capdepera,2026-11-28,19.5,10.5,72.5,10.8,0
+Consell,2026-11-28,18.6,3.6,83.7,16.9,0
+Costitx,2026-11-28,19.3,6,86.1,6.1,0
+Deià,2026-11-28,18.7,11.2,64.3,8.3,0
+Escorca,2026-11-28,11.3,2.4,87.7,1.1,0
+Esporles,2026-11-28,17.8,6.9,85,10.5,0
+Estellencs,2026-11-28,19.9,9.7,72.3,8.6,0
+Felanitx,2026-11-28,20,9.5,75.5,12.9,0
+Fornalutx,2026-11-28,17.5,9,75.5,11.1,0
+Inca,2026-11-28,20,8.4,73,11.1,0
+Lloret de Vistalegre,2026-11-28,20.9,7.3,80.4,2.1,0
+Lloseta,2026-11-28,19.2,6.5,79.4,18.7,0
+Llubí,2026-11-28,21.8,3.8,80.4,7.2,0
+Llucmajor,2026-11-28,,,,14,0
+Manacor,2026-11-28,19.2,5.3,77.9,10.8,0
+Mancor,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Maria de la Salut,2026-11-28,19.2,8.3,79.4,10.8,0
+Marratxí,2026-11-28,19.4,9.6,71.3,15.4,0
+Montuïri,2026-11-28,19.2,2,86.4,11.9,0
+Muro,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Palma,2026-11-28,18.9,10.1,74.7,10.4,0
+Petra,2026-11-28,20.7,6.4,77.4,10.8,0
+Pollença,2026-11-28,18.2,9.3,56.3,12.9,0
+Porreres,2026-11-28,19.9,7.6,72,11.2,0
+Sa Pobla,2026-11-28,20.4,5.3,76.6,0,0
+Puigpunyent,2026-11-28,19,9.9,73.4,11.7,0
+Ses Salines,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Sant Joan,2026-11-28,18.8,7.4,65,8.9,0
+Sant Llorenç des Cardassar,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Sencelles,2026-11-28,19.9,4.9,81.6,9.3,0
+Santa Eugènia,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Santa Margalida,2026-11-28,21,8.8,73.9,11.2,0
+Santa María del Camí,2026-11-28,18.8,5.7,78,14.8,0
+Santanyí,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Selva,2026-11-28,20.8,9,69.2,8.2,0
+Sineu,2026-11-28,NaN,NaN,NaN,NaN,NaN
+Sóller,2026-11-28,,,,10.4,0
+Son Servera,2026-11-28,20,10.5,66.9,11.2,0
+Valldemossa,2026-11-28,17,9.6,74.9,7.2,0
+Vilafranca de Bonany,2026-11-28,19.4,7.7,76.6,11.5,0
