@@ -1,0 +1,55 @@
+Station,Date,Max Temperature (°C),Min Temperature (°C),Avg Humidity (%),Max Wind (km/h),Total Precipitation (l)
+Alaró,2026-12-11,17.9,9.6,64.4,0,0
+Alcúdia,2026-12-11,18.5,6.8,79.7,20.5,0
+Algaida,2026-12-11,19,9.1,78.5,16.9,0
+Andratx,2026-12-11,17,11,74.4,23,0
+Ariany,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Artà,2026-12-11,19.3,7.6,86.3,13,0
+Banyalbufar,2026-12-11,15,10.8,87.1,10.5,0.2
+Binissalem,2026-12-11,22.6,5.7,81.6,6.4,0
+Búger,2026-12-11,21.1,5.4,83.9,10.3,0
+Bunyola,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Cabrera,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Calvià,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Campanet,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Campos,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Capdepera,2026-12-11,18.7,11.5,78.3,10.1,0
+Consell,2026-12-11,19.4,5.8,82.4,13.7,0
+Costitx,2026-12-11,18.9,6.8,83.6,4.3,0
+Deià,2026-12-11,16.6,12.1,74.3,13.3,0
+Escorca,2026-12-11,10.5,5.3,88.4,20.5,0
+Esporles,2026-12-11,15.2,8.1,88.7,23.8,0
+Estellencs,2026-12-11,16.8,10.8,78.2,13.3,0
+Felanitx,2026-12-11,21.7,9.3,81.4,10.8,0
+Fornalutx,2026-12-11,16.4,10.5,81.2,9.7,0
+Inca,2026-12-11,20.7,8.9,77.2,13,0
+Lloret de Vistalegre,2026-12-11,20.2,7.9,83.4,2.6,0
+Lloseta,2026-12-11,19.5,7.8,79.3,16.2,0
+Llubí,2026-12-11,21.3,6.6,80.2,5,0
+Llucmajor,2026-12-11,,,,14.4,0
+Manacor,2026-12-11,19.4,8.1,84.6,7.6,0.3
+Mancor,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Maria de la Salut,2026-12-11,19.3,7.3,82.8,9.4,0
+Marratxí,2026-12-11,20.4,10.7,73.3,17.2,0
+Montuïri,2026-12-11,19.4,4.1,89,9,0.3
+Muro,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Palma,2026-12-11,17.3,11.1,76.2,30.6,0
+Petra,2026-12-11,19.8,7.2,81.2,8.5,0
+Pollença,2026-12-11,16.9,9,56.6,19.3,0
+Porreres,2026-12-11,20.8,8.3,77.2,9.7,0
+Sa Pobla,2026-12-11,20.2,7.8,75.4,0.3,0
+Puigpunyent,2026-12-11,16.6,10.5,79.4,19.8,0
+Ses Salines,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Sant Joan,2026-12-11,19.1,8.7,57.1,7.7,0.25
+Sant Llorenç des Cardassar,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Sencelles,2026-12-11,21.9,6.8,81.9,6.9,0
+Santa Eugènia,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Santa Margalida,2026-12-11,20.1,8.3,79.3,8.3,0
+Santa María del Camí,2026-12-11,19.7,7.9,71.6,18.7,0
+Santanyí,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Selva,2026-12-11,20.1,8.3,77.1,7.1,0
+Sineu,2026-12-11,NaN,NaN,NaN,NaN,NaN
+Sóller,2026-12-11,,,,16.6,0
+Son Servera,2026-12-11,18.2,10.2,77.1,11.2,0
+Valldemossa,2026-12-11,14.6,9.9,84.5,7.9,0
+Vilafranca de Bonany,2026-12-11,18.6,9.1,81.1,7.6,0
